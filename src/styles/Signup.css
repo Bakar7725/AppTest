@@ -1,0 +1,59 @@
+.signup-content {
+  background-color: #000;
+  border: 1px solid black;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.signup-form {
+  width: 100%;
+  padding: 0 40px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.signup-form input {
+  width: 100%;
+  padding: 10px 8px;
+  margin-bottom: 6px;
+  background-color: #1a1a1a;
+  border: 1px solid #494848;
+  border-radius: 3px;
+  color: #fff;
+  font-size: 12px;
+}
+
+.signup-button {
+  width: 100%;
+  padding: 8px;
+  margin-top: 8px;
+  background-color: #0095f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+.signup-info-text,
+.signup-terms-text {
+  font-size: 11px;
+  color: #a8a8a8;
+  margin: 10px 0;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.signup-info-text a,
+.signup-terms-text a {
+  color: #0095f6;
+  text-decoration: none;
+}
+
+.signup-info-text a:hover,
+.signup-terms-text a:hover {
+  text-decoration: underline;
+}

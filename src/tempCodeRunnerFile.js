@@ -1,0 +1,1 @@
+<p>© 2025 SocialLink All rights reserved.</p>
